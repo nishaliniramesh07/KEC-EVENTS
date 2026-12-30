@@ -1,0 +1,72 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Code Sprint Hackathon",
+      "type": "Technical",
+      "date": "2027-01-22",
+      "time": "09:00",
+      "venue": "CSE Lab",
+      "seats": 82,
+      "points": 20,
+      "about": "Build a working project in one day with your team."
+    },
+    {
+      "id": "2",
+      "title": "Rhythm Night",
+      "type": "Cultural",
+      "date": "2027-02-05",
+      "time": "17:00",
+      "venue": "Open Auditorium",
+      "seats": 300,
+      "points": 10,
+      "about": "Music, dance and drama by students of all departments."
+    },
+    {
+      "id": "3",
+      "title": "Robo Race",
+      "type": "Technical",
+      "date": "2027-02-05",
+      "time": "17:00",
+      "venue": "Mech Block",
+      "seats": 40,
+      "points": 15,
+      "about": "Race your robot through an obstacle track."
+    },
+    {
+      "id": "4",
+      "title": "Inter-Department Cricket",
+      "type": "Sports",
+      "date": "2027-02-18",
+      "time": "08:00",
+      "venue": "College Ground",
+      "seats": 120,
+      "points": 10,
+      "about": "Knockout matches between departments."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@kec.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "name": "nisha",
+      "email": "nishalini09@gmail.com",
+      "password": "123456",
+      "role": "student",
+      "id": "TPvO4na"
+    },
+    {
+      "name": "nisha",
+      "email": "nisha@gmail.com",
+      "password": "123456",
+      "role": "student",
+      "id": "n7VnCJq"
+    }
+  ],
+  "registrations": []
+}
